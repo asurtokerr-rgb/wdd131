@@ -1,0 +1,151 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Roboto', sans-serif;
+}
+
+
+:root {
+    --primary-color: #02106f;
+    --secondary-color: #FFD700;
+    --primary-text-color: #FFFFFF;
+}
+
+header {
+    background-color: var(--primary-color);
+    color: var(--primary-text-color);
+    text-align: center;
+    padding: 2rem;
+
+}
+
+form {
+
+    background-color: rgb(226, 225, 224);
+    padding: 1rem;
+}
+
+select,
+input[type="text"],
+input[type="radio"],
+input[type="date"],
+textarea {
+    display: block;
+    padding: .8rem;
+    width: 100%;
+    max-width: 400px;
+    margin-bottom: 1.5rem;
+    background-color: aliceblue;
+    border-radius: 6px;
+    font-size: medium;
+
+}
+
+form select {
+    max-width: 435px;
+}
+
+input[type="checkbox"] {
+    margin-right: 6px;
+}
+
+.placeholder {
+    color: gray;
+}
+
+/* star rating */
+.star {
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: left;
+    max-width: 450px;
+}
+
+.star input {
+    display: none;
+    position: relative;
+    caret-color: rgba(0, 0, 0, 0);
+
+}
+
+.star>label {
+
+    color: var(--secondary-color);
+    width: 35px;
+    height: 35px;
+    font-size: 2.5rem;
+    caret-color: rgba(0, 0, 0, 0);
+    transition: 0.2s ease;
+    margin: -1rem 1.5rem 1.5rem 1.5rem;
+}
+
+.star label:hover {
+    color: var(--primary-color);
+}
+
+.star label:active::before {
+    transform: scale(1.1);
+}
+
+.star label::before {
+    content: "\2606";
+}
+
+.star input:checked~label::before {
+    content: "\2605";
+}
+
+/* labels */
+form label,
+div {
+    display: block;
+    color: var(--primary-color);
+    font-size: 1.2rem;
+
+}
+
+div {
+    margin: .5rem 0;
+}
+
+/* submit button */
+form input[type="submit"] {
+    padding: 1rem;
+    width: 96%;
+    background-color: var(--primary-color);
+    color: var(--primary-text-color);
+    font-size: large;
+    font-weight: bold;
+    box-shadow: gray;
+}
+
+/* footer */
+footer {
+    display: block;
+    background-color: var(--primary-color);
+    color: var(--primary-text-color);
+    text-align: center;
+    align-content: center;
+    height: auto;
+    padding: 20px 0;
+}
+
+
+@media screen and (min-width: 640px) {
+    body {
+        margin: 0 5rem;
+    }
+
+    h1 {
+        justify-self: left;
+    }
+
+    div {
+        max-width: 450px;
+    }
+
+    input[type="submit"] {
+        max-width: 450px;
+    }
+
+}

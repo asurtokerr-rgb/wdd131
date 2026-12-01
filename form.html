@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Kerr Raphael J. Asurto">
+    <meta name="description"
+        content="W05 Assignment: Product Review Form | apply good form design principles, meet specific field requirements, and user-friendly form">
+    <title>Product Review Form | Kerr Asurto</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/form.css">
+    <script src="scripts/form.js" defer></script>
+
+</head>
+
+<body>
+    <header>
+        <h1>Product Review</h1>
+    </header>
+    <main>
+        <form action="review.html" method="get">
+            <label>Product Name<select name="product" id="product" required>
+                    <option value="" disabled selected class="placeholder">Select a Product...</option>
+                    <!-- other option from an array -->
+                </select></label>
+            <!-- ratings -->
+            <div>Overall Rating </div>
+            <div class="star">
+                <input type="radio" id="fivestar" name="star" value="5" required><label for="fivestar"></label>
+                <input type="radio" id="fourstar" name="star" value="4" required><label for="fourstar"></label>
+                <input type="radio" id="threestar" name="star" value="3" required><label for="threestar"></label>
+                <input type="radio" id="twostar" name="star" value="2" required><label for="twostar"></label>
+                <input type="radio" id="onestar" name="star" value="1" required><label for="onestar"></label>
+            </div>
+
+
+
+
+
+            <!-- Date -->
+            <label> Date of Installation<input type="date" name="date" id="date" required></label>
+            <!-- useful features -->
+            <div>Which features you found useful in the product? (Check all that apply)</div>
+            <label><input type="checkbox" name="durability" id="f1" value="yes">Durability</label>
+            <label><input type="checkbox" name="ease of use" id="f2" value="yes">Ease of Use</label>
+            <label><input type="checkbox" name="performance" id="f3" value="yes">Performance</label>
+            <label><input type="checkbox" name="design" id="f4" value="yes">Design</label>
+
+            <div>
+                <label>Written Review (Optional)<textarea name="review" id="review"></textarea></label>
+            </div>
+            <div>
+                <label>Your Name (Optional) <input type="text" name="name" id="name"></label>
+            </div>
+            <input type="submit" class="button" value="Send my Review">
+
+        </form>
+    </main>
+    <footer>
+        <p><span id="currentyear"></span> ✏️ Kerr Asurto ✏️ Philippines</p>
+        <p id="lastModified"></p>
+    </footer>
+
+</body>
+
+</html>
