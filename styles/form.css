@@ -11,12 +11,23 @@
     --primary-text-color: #FFFFFF;
 }
 
+
+
 header {
     background-color: var(--primary-color);
     color: var(--primary-text-color);
     text-align: center;
     padding: 2rem;
 
+}
+
+main {
+    min-height: 30rem;
+}
+
+h2,
+h3 {
+    justify-self: center;
 }
 
 form {
