@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="W06 Project. The memorize page shows scripture verses to the user in which the user will memorize and input words that are missing">
+    <meta name="name" content="Kerr Raphael J. Asurto">
+    <title>Scripture Mastery Memorization | Memorize Page | Kerr Asurto</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/kerr-site.css">
+    <script src="scripts/kerr-site.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <div class="head">
+            <img src="images/scripture-mastery-logo.webp" alt="Site Logo">
+            <h1>Scripture Mastery Memorization</h1>
+        </div>
+
+        <button type="button" id="menu" aria-label="Open Menu"></button>
+        <nav class="navigation">
+            <a href="kerr-site.html">Home</a>
+            <a href="memorize.html">Memorize</a>
+            <a href="site-feedback.html">Site Feedback</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="scripture"></div>
+        <div class="buttons">
+            <button class="decreaseWords">Hide Words</button>
+            <button class="nextVerse" onclick="window.location.href='memorize.html'">Next Verse</button>
+            <button class="fullVerse">Full Verse</button>
+        </div>
+
+    </main>
+
+    <footer>
+        <p><span id="currentyear"></span> ✏️ Kerr Asurto ✏️ Philippines</p>
+    </footer>
+</body>
+
+</html>

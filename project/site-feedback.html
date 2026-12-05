@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="W06 Project. Home page of the site. The site helps the user memorize the scripture mastery in a fun and enjoyable way">
+    <meta name="name" content="Kerr Raphael J. Asurto">
+    <title>Scripture Mastery Memorization | Home Page | Kerr Asurto</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/kerr-site.css">
+    <script src="scripts/kerr-site.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <div class="head">
+            <img src="images/scripture-mastery-logo.webp" alt="Site Logo">
+            <h1>Scripture Mastery Memorization</h1>
+        </div>
+
+        <button type="button" id="menu" aria-label="Open Menu"></button>
+        <nav class="navigation">
+            <a href="kerr-site.html">Home</a>
+            <a href="memorize.html">Memorize</a>
+            <a href="site-feedback.html">Site Feedback</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Rate our Scripture Mastery Memorization and send Feedback!</h2>
+        <form action="thanks.html" method="get">
+            <div>How has this site helped improve your scripture mastery memorization?</div>
+            <label><input type="radio" id="one" name="Memorization" value="1" required>Significantly declined</label>
+            <label><input type="radio" id="two" name="Memorization" value="2" required>Slightly declined</label>
+            <label><input type="radio" id="three" name="Memorization" value="3" required>Not improved at all</label>
+            <label><input type="radio" id="four" name="Memorization" value="4" required>Slightly improved</label>
+            <label><input type="radio" id="five" name="Memorization" value="5" required>Significantly improved</label>
+
+            <div>What did you like most about this site? (Select all that apply)</div>
+            <label><input type="checkbox" name="design" id="c1" value="yes">Clean Design</label>
+            <label><input type="checkbox" name="user-friendly" id="c2" value="yes">User-friendly</label>
+            <label><input type="checkbox" name="fast loading" id="c3" value="yes">Fast Loading</label>
+            <label><input type="checkbox" name="interactive" id="c4" value="yes">Interactive</label>
+            <label><input type="checkbox" name="helpful" id="c5" value="yes">Helpful</label>
+
+            <div>Overall Rating </div>
+            <div class="star">
+                <input type="radio" id="fivestar" name="star" value="5" required><label for="fivestar"></label>
+                <input type="radio" id="fourstar" name="star" value="4" required><label for="fourstar"></label>
+                <input type="radio" id="threestar" name="star" value="3" required><label for="threestar"></label>
+                <input type="radio" id="twostar" name="star" value="2" required><label for="twostar"></label>
+                <input type="radio" id="onestar" name="star" value="1" required><label for="onestar"></label>
+            </div>
+            <div><label>Written Review(Optional)<textarea name="review" id="review"></textarea></label></div>
+            <div><label>Your Name(Optional)<input type="text" name="name" id="name"
+                        autocomplete="additional-name"></label></div>
+            <input type="submit" class="submit" value="Send Review">
+
+
+        </form>
+
+
+    </main>
+
+    <footer>
+        <p><span id="currentyear"></span> ✏️ Kerr Asurto ✏️ Philippines</p>
+    </footer>
+</body>
+
+</html>
